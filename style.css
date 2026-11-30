@@ -1,3 +1,16 @@
+/* ========== Font ========== */
+@font-face {
+  font-family: "Lexend";
+  src: url("assets+/font/Lexend-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-text: "Lexend", Arial, sans-serif;
+}
+
 /* ========== Grundlagen ========== */
 * {
   box-sizing: border-box;
@@ -10,7 +23,7 @@ html {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-text);
   line-height: 1.6;
   color: #333;
 }

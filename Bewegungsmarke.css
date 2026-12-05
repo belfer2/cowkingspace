@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #DBBB08;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: min(320px, 70vw);
+}
+
+.head {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.crown {
+  position: absolute;
+  left: 8%;
+  top: 5%;
+  width: 83%;
+  height: auto;
+  animation: drop 1s ease-in both;
+}
+
+@keyframes drop {
+  0%   { transform: translateY(-100vh); }
+  70%  { transform: translateY(0); animation-timing-function: ease-out; }
+  85%  { transform: translateY(-10%); animation-timing-function: ease-in; }
+  100% { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crown {
+    animation: none;
+  }
+}

@@ -60,6 +60,9 @@ nav {
   width: auto;
   height: 40px;
   display: block;
+  padding: 3px;
+  background: var(--color-yellow);
+  border-radius: 50%;
 }
 
 .nav-right {
@@ -727,6 +730,7 @@ button.btn {
 
 /* Fenster links (vorerst Platzhalter) */
 .brand-media {
+  position: relative;
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
@@ -742,6 +746,16 @@ button.btn {
 .brand-media-yellow {
   background: var(--color-yellow);
   color: var(--color-black);
+}
+
+.brand-media img,
+.brand-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  object-fit: contain;
 }
 
 .brand .brand-text p {
@@ -802,6 +816,10 @@ button.btn {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 3rem;
+}
+
+.font-sample-regular {
+  font-weight: 400;
 }
 
 .font-samples h3 {

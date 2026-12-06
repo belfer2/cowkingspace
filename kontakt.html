@@ -49,7 +49,7 @@
       <section class="contact-form-column">
         <h2>Schreib uns</h2>
 
-        <form class="contact-form" action="#" method="post">
+        <form class="contact-form">
           <div class="form-field">
             <label for="name">Name <span class="field-hint">(Pflichtfeld)</span></label>
             <input type="text" id="name" name="name" autocomplete="name" required>
@@ -89,7 +89,13 @@
             <a href="datenschutz.html">Datenschutzerklärung</a>.
           </p>
 
-          <button type="submit" class="btn btn-dark">Nachricht senden</button>
+          <p class="form-note" id="formular-hinweis">
+            <strong>Studienprojekt:</strong> Dieses Formular sendet nichts ab.
+          </p>
+
+          <button type="button" class="btn btn-dark" aria-describedby="formular-hinweis">
+            Nachricht senden
+          </button>
         </form>
       </section>
 
@@ -137,12 +143,17 @@
   <!-- Footer -->
   <footer>
     <ul>
-      <li><a href="#">Impressum</a></li>
-      <li><a href="#">Datenschutz</a></li>
-      <li><a href="#">AGB</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+      <li><a href="lizenz.html">Nutzungsbedingungen</a></li>
+      <li><a href="bildnachweise.html">Bildnachweise</a></li>
+      <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
       <li><a href="kontakt.html">Kontakt</a></li>
-      <li><a href="#">FAQ</a></li>
     </ul>
+    <p class="footer-note">
+      © 2026 Cow King Space GmbH (fiktiv) · Studienprojekt an der TU Wien
+      (Wirtschaftsinformatik), kein echtes Angebot.
+    </p>
   </footer>
 
 </body>
